@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.env
+# Source PDFs belong to the DFG and the European Commission; fetch them with scripts/fetch_sources.py
+data/raw/
+data/models/
+data/index/
+data/chunks.json
+# Retrieved passages of the source documents; rebuild with `run_answers.py prepare` and `judge-prepare`
+eval/results/prompts.jsonl
+eval/results/judge_prompts.jsonl

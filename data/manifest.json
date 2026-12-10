@@ -1,0 +1,46 @@
+{
+  "dfg-50-02": {
+    "sha256": "fd67592a205595f164fc3526d1a8b12949e46951464698ef326e781fe8ac4b7d",
+    "bytes": 146040
+  },
+  "dfg-50-10": {
+    "sha256": "54fa09f7f22036866bf3116301d7bba4d44a502ede7f0241fcbc6c5d999fb50f",
+    "bytes": 261180
+  },
+  "dfg-52-18": {
+    "sha256": "58c7dece43f3994558168599aa0b80d10e4b9cbfa27e6cd49998407c049d11fc",
+    "bytes": 96151
+  },
+  "dfg-52-19": {
+    "sha256": "c9c77f7275fd705ff337f08a17550d92e9777714ed4f3102416edb18f2019c6d",
+    "bytes": 152761
+  },
+  "dfg-10-210": {
+    "sha256": "ce49096f31928dc35af2f9530502269c5db1eded5c58d7690ba08138e326b5a4",
+    "bytes": 111787
+  },
+  "dfg-10-219": {
+    "sha256": "53fa751e2ee73fb283bdfa5d4b0c35c4883a3a9e3b8deadd840010d88b882665",
+    "bytes": 137408
+  },
+  "dfg-10-223": {
+    "sha256": "5fc040c262af8580f80982d74a03e70affd2a8c7b68f27eac8d10a48f933b4f5",
+    "bytes": 153816
+  },
+  "dfg-60-12": {
+    "sha256": "57918617c59b83b346989740a523d197446af366f7aa41efd8ebb95351b8fce6",
+    "bytes": 60172
+  },
+  "dfg-2-00": {
+    "sha256": "ce6da16a7b733af45daec730a9d8718fa76ed872ba46221e3bb2fb9805e68c83",
+    "bytes": 1178317
+  },
+  "erc-wp-2027": {
+    "sha256": "013b1f8713c09bce509b795982cc70b5eb38f40ca4d079743dedd73f6be64dd0",
+    "bytes": 935350
+  },
+  "erc-ifa-stg-cog": {
+    "sha256": "edbbbaaae069a81891f133bf71c61648e275febd0d0a3860cc8ffd176ff11e45",
+    "bytes": 1215546
+  }
+}

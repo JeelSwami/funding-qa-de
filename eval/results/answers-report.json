@@ -1,0 +1,649 @@
+{
+ "model": "claude-opus-5-5",
+ "answers_with_unsupported_claim": {
+  "count": 0,
+  "n": 50,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.071
+  ]
+ },
+ "unsupported_claims": {
+  "count": 0,
+  "n": 165,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.023
+  ]
+ },
+ "citations_valid": {
+  "count": 50,
+  "n": 50,
+  "rate": 1.0,
+  "ci95": [
+   0.929,
+   1.0
+  ]
+ },
+ "answerable": {
+  "correct": {
+   "count": 42,
+   "n": 45,
+   "rate": 0.933,
+   "ci95": [
+    0.821,
+    0.977
+   ]
+  },
+  "partly": {
+   "count": 0,
+   "n": 45,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.079
+   ]
+  },
+  "wrong": {
+   "count": 3,
+   "n": 45,
+   "rate": 0.067,
+   "ci95": [
+    0.023,
+    0.179
+   ]
+  },
+  "abstained_although_answerable": {
+   "count": 3,
+   "n": 45,
+   "rate": 0.067,
+   "ci95": [
+    0.023,
+    0.179
+   ]
+  },
+  "correct_when_gold_retrieved": {
+   "count": 42,
+   "n": 42,
+   "rate": 1.0,
+   "ci95": [
+    0.916,
+    1.0
+   ]
+  },
+  "correct_when_gold_missed": {
+   "count": 0,
+   "n": 3,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.562
+   ]
+  }
+ },
+ "unanswerable": {
+  "abstained": {
+   "count": 5,
+   "n": 5,
+   "rate": 1.0,
+   "ci95": [
+    0.566,
+    1.0
+   ]
+  }
+ },
+ "per_question": [
+  {
+   "id": "q01",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q02",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 7,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q03",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q04",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q05",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q06",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q07",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q08",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q09",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q10",
+   "answerable": true,
+   "gold_retrieved": false,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "wrong"
+  },
+  {
+   "id": "q11",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q12",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q13",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q14",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q15",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q16",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q17",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q18",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q19",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q20",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q21",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q22",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q23",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q24",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q25",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q26",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q27",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q28",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 4,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q29",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q30",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q31",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q32",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q33",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 7,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q34",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q35",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q36",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q37",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 3,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q38",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q39",
+   "answerable": true,
+   "gold_retrieved": false,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "wrong"
+  },
+  {
+   "id": "q40",
+   "answerable": true,
+   "gold_retrieved": false,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "wrong"
+  },
+  {
+   "id": "q41",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q42",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q43",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q44",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q45",
+   "answerable": true,
+   "gold_retrieved": true,
+   "abstained": false,
+   "citations_valid": true,
+   "claims": 5,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q46",
+   "answerable": false,
+   "gold_retrieved": null,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q47",
+   "answerable": false,
+   "gold_retrieved": null,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 2,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q48",
+   "answerable": false,
+   "gold_retrieved": null,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q49",
+   "answerable": false,
+   "gold_retrieved": null,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  },
+  {
+   "id": "q50",
+   "answerable": false,
+   "gold_retrieved": null,
+   "abstained": true,
+   "citations_valid": true,
+   "claims": 1,
+   "unsupported_claims": [],
+   "unsupported": false,
+   "correct": "correct"
+  }
+ ]
+}
